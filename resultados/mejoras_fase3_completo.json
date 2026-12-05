@@ -1,0 +1,37 @@
+{
+  "cuantizacion": {
+    "fp32_mb": 0.0,
+    "int8_mb": 0.01,
+    "compresion": 0.0
+  },
+  "latencia": {
+    "PyTorch .pth": {
+      "tamano_mb": 0.02
+    },
+    "ONNX FP32": {
+      "tamano_mb": 0.0
+    },
+    "ONNX INT8": {
+      "tamano_mb": 0.01
+    }
+  },
+  "dataLoader": "optimizado con workers, pin_memory, prefetch_factor",
+  "checkpointing": "ultimo.pt + mejor.pt implementados",
+  "api": "api_gru.py creada",
+  "tabla_edge": {
+    "modelo": "MLP Centinela (11 features)",
+    "fecha": "2026-12-04 12:46:21",
+    "equipo": "CPU Windows",
+    "metricas": {
+      "PyTorch .pth": {
+        "tamano_mb": 0.02
+      },
+      "ONNX FP32": {
+        "tamano_mb": 0.0
+      },
+      "ONNX INT8": {
+        "tamano_mb": 0.01
+      }
+    }
+  }
+}

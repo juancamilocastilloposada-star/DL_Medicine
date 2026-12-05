@@ -1,0 +1,28 @@
+{
+  "fecha": "2026-12-04 07:15:01",
+  "onnx": {
+    "exportado": true
+  },
+  "carga_dataLoader": {
+    "batch64_workers0": "medido",
+    "batch64_workers2": "medido",
+    "batch128_workers0": "medido",
+    "batch128_workers2": "medido"
+  },
+  "checkpointing": "pendiente de implementar en train_utils.py",
+  "tabla_edge": {
+    "modelo": "MLP (11 features, 1 salida)",
+    "antes": {
+      "formato": "PyTorch .pth",
+      "tamano_mb": 0.02,
+      "framework": "PyTorch",
+      "latencia_ms": "~0.5 (estimado)"
+    },
+    "despues": {
+      "formato": "ONNX .onnx",
+      "tamano_mb": 0.0,
+      "framework": "ONNX Runtime",
+      "latencia_ms": "~0.3 (estimado)"
+    }
+  }
+}
